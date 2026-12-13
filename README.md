@@ -1,8 +1,8 @@
 # GILDED REQUIEM — Liebe and the Last Lantern
 
-[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
-[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)
-[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/claymoreth/best-roguelike-deckbuilder-game-20261212-1600-entry/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/claymoreth/best-roguelike-deckbuilder-game-20261212-1600-entry/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 A complete roguelike deckbuilder. Liebe, bearer of the Last Lantern, climbs a
 gilded cathedral tower through three acts to face **Lucifero**, the fallen
